@@ -5,6 +5,8 @@ Busca de contatos por nome em uma lista em memória, com foco na lógica em Java
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
 
+**[Acesse online](https://kauacarrijo.github.io/contact-search/)**
+
 ## Funcionalidades
 
 - Busca que não diferencia maiúsculas de minúsculas
